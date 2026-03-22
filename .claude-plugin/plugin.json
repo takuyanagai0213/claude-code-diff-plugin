@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-diff",
+  "description": "Reverse-engineer Claude Code binaries to discover unreleased features, telemetry changes, and A/B test codenames. Compare versions to track Anthropic's cognitive architecture roadmap.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Flywheel Engineer"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/takuyanagai0213/claude-code-diff-plugin"
+  },
+  "license": "MIT"
+}
